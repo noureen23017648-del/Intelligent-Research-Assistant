@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local PDFs and vector database
+data/pdfs/
+data/qdrant_db/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/

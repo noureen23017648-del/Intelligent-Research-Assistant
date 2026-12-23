@@ -1,0 +1,9 @@
+streamlit
+pymupdf
+Pillow
+pytesseract
+sentence-transformers
+qdrant-client
+rank-bm25
+ollama
+langgraph
